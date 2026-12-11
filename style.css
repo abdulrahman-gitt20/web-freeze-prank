@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid #ff3030;
+    border-radius: 15px;
+    background: #100909;
+    box-shadow: 0 0 35px #8b0000;
+    animation: glow 2s infinite alternate;
+}
+
+h1 {
+    color: #ff3030;
+    font-size: 38px;
+    margin-bottom: 15px;
+    animation: glitch 0.3s infinite;
+}
+
+p {
+    color: #aaa;
+    margin: 15px 0;
+}
+
+h2 {
+    color: #ff5050;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+.loader {
+    width: 65px;
+    height: 65px;
+    border: 6px solid #333;
+    border-top: 6px solid red;
+    border-radius: 50%;
+    margin: 30px auto;
+    animation: spin 1s linear infinite;
+}
+
+#timer {
+    font-size: 30px;
+    color: #ff3333;
+    font-weight: bold;
+}
+
+button {
+    background: #ff2222;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: white;
+    color: red;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 15px #700000; }
+    to { box-shadow: 0 0 40px red; }
+}
+
+@keyframes glitch {
+    0%, 100% { transform: translate(0); }
+    25% { transform: translate(2px, -1px); }
+    50% { transform: translate(-2px, 1px); }
+    75% { transform: translate(1px, 2px); }
+}
